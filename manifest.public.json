@@ -1,0 +1,8 @@
+{
+  "schema": "rec-public-commitment.v1",
+  "title": "REC evidence package commitment",
+  "created_at_utc": "2026-06-11T18:53:34.7046684Z",
+  "private_manifest_sha256": "94b8e6cbcb3a9d54dbc4b2a8f3530ac1fdd82a16845758b82414df55a7425a1e",
+  "hash_algorithm": "SHA-256",
+  "commitment_note": "This file can be published to prove a prior commitment to the private evidence manifest without publishing the original archive content."
+}
